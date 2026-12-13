@@ -21,6 +21,15 @@
             RC(1,15) RC(1,16)
         >;
     };
+
+    esb_split {
+        compatible = "zmk,esb-split";
+        /* Same arbitrary ESB address on the dongle and both halves.
+         * Change these if another ESB keyboard is used nearby. */
+        base-addr-0 = <0x6D 0x65 0x6F 0x77>;
+        base-addr-1 = <0x4D 0x45 0x4F 0x57>;
+        addr-prefix = <0x9A 0x3C 0x71 0xE5 0xB2 0x48 0xD6 0x0F>;
+    };
 };
 
 &physical_layout_meow {

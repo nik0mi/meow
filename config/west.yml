@@ -4,6 +4,10 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: urob
       url-base: https://github.com/urob
+    - name: badjeff
+      url-base: https://github.com/badjeff
+    - name: nrfconnect
+      url-base: https://github.com/nrfconnect
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -15,5 +19,19 @@ manifest:
     - name: zmk-unicode
       remote: urob
       revision: v0.3
+    # ESB split transport (zmk-0.3 branch matches ZMK v0.3 / Zephyr 3.5)
+    - name: zmk-feature-split-esb
+      remote: badjeff
+      revision: zmk-0.3
+    # nRF Connect SDK pieces used by the ESB/MPSL implementation
+    - name: sdk-nrf
+      remote: nrfconnect
+      revision: v2.6.4
+      path: nrf
+    - name: nrfxlib
+      remote: nrfconnect
+      revision: v2.6.4
+      repo-path: sdk-nrfxlib
+      path: nrfxlib
   self:
     path: config
