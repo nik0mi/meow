@@ -1,1 +1,1 @@
-<img width="760" height="2093" alt="image" src="https://github.com/user-attachments/assets/54c6cb3e-a9b7-4238-8baf-29f1fcbe7784" />
+<img width="1520" height="1075" alt="my_keymap" src="https://github.com/user-attachments/assets/18486970-9a8a-4d77-b720-5f432d0e429f" />
